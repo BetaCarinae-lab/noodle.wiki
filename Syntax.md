@@ -10,7 +10,7 @@ writeLn is your console.log() or your printLn!()
 Then, lets look at how to build a basic thing that takes the users input and echos it back:  
 (Note, as of 1.3.0 query is buggy)  
 `
-string usrInput is query("Enter anything!: ")
+string usrInput is query("Enter anything!: ")  
 writeLn(<usrInput>)
 `  
 and now we get to the biggest concept with noodle  
@@ -23,5 +23,5 @@ and it should write
 `Enter Anything!: `  
 then you will write a value like "Hello"  
 and then it will say
-`Enter Anything:Enter Anything!:`
+`Enter Anything!:Enter Anything!:`
 because query is buggy (1.3.0/1.2.0, just type the value again, it should work then.
