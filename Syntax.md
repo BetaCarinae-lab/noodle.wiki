@@ -9,10 +9,10 @@ writeLn is your console.log() or your printLn!()
 ## Echo-er
 Then, lets look at how to build a basic thing that takes the users input and echos it back:  
 (Note, as of 1.3.0 query is buggy)  
-`
+```
 string usrInput is query("Enter anything!: ")  
 writeLn(<usrInput>)
-`  
+```
 and now we get to the biggest concept with noodle  
 the <>, because i wrote the language in ohm i had to find a way to access variables, and writeLn(usrInput) led  
 to multiple problems. so <usrInput> basically retrieves the value from the env and outputs it  
@@ -24,7 +24,7 @@ and it should write
 then you will write a value like "Hello"  
 and then it will say
 `Enter Anything!:Enter Anything!:`
-because query is buggy (1.3.0/1.2.0, just type the value again, it should work then.
+because query is buggy (1.3.0/1.2.0), just type the value again, it should work then.
 
 ## Indepth in variables
 Variables have multiple types  
@@ -82,3 +82,58 @@ And you get properties/methods like:
 writeLn(<exobject.property>)
 <exobject.exmethd()>
 ```
+
+## Others
+
+### Loops
+
+To loop, use: 
+```
+loop <number of times> {
+  writeLn("This will repeat for that number of times!")
+}
+```
+
+Oh and yes, to loop infinitely just use `inf` as the number of times
+
+### Try/Catch
+```
+try {
+  #(try thing here)
+} catch(<optional error var name>) {
+   writeLn(<error var name>)
+}
+```
+We don't have `finally` because i think `finally` is stupid.
+
+### If/Else
+```
+if(<condition>) {
+  #(condition is true)
+} else {
+  #(back up)
+}
+```
+
+### Bools
+True is `true`, `yes` or `yeah`  
+(do not use the last one in anything important)  
+False is `false`, `no`, or `nah`  
+(same as true here, don't use `nah` in important things)  
+#### Bool Things
+| Thing    | Description |
+| ----------- | ----------- |
+| `<bool> && <bool>`   | Boolean And |
+| `<bool> || <bool>` | Boolean Or |
+| `<bool> :: <bool>` | Boolean Xor |
+| `!<bool>` | Boolean Not |
+
+(The 2nd to last one is OR, its `||`, Markdown was being weird, TODO: Fix)
+
+### Array
+Arrays are declared like:  
+`array [name] is [values]`  
+so `array arr is [10, 20, 30`  
+you can access them like:  
+`<[name] at [point]`  
+`<arr at 10>`  
