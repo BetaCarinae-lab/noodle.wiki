@@ -35,3 +35,15 @@ while(!<WINDOW_SHOULD_CLOSE#()>) {
 
 <CLOSE_WINDOW#()>
 ```
+
+### RECTANGLE
+`<RECTANGLE#(x: number, y: number, w: number, h: number, r: number[0-255], g: number[0-255], b: number[0-255], a: number[0-255])>`
+For example this:  
+`<RECTANGLE#(10, 10, 20, 20, 255, 255, 255, 255)>`
+would create a white rectangle from 10, 10, to 30, 30
+
+#### TEXT
+`<TEXT#(text: string, x: number, y: number, size: number, r: number[0-255], g: number[0-255], b: number[0-255], a: number[0-255])>`
+For example this:
+`<TEXT#("text", 0, 0, 20, 255, 255, 255, 255)>`
+would create text saying `"text"` at 0, 0 with a size of 20
