@@ -43,7 +43,34 @@ For example this:
 would create a white rectangle from 10, 10, to 30, 30
 
 #### TEXT
-`<TEXT#(text: string, x: number, y: number, size: number, r: number[0-255], g: number[0-255], b: number[0-255], a: number[0-255])>`
-For example this:
-`<TEXT#("text", 0, 0, 20, 255, 255, 255, 255)>`
-would create text saying `"text"` at 0, 0 with a size of 20
+`<TEXT#(text: string, x: number, y: number, size: number, r: number[0-255], g: number[0-255], b: number[0-255], a: number[0-255])>`  
+For example this:  
+`<TEXT#("text", 0, 0, 20, 255, 255, 255, 255)>`  
+would create text saying `"text"` at 0, 0 with a size of 20  
+  
+#### CLEAR_BACKGROUND  
+`<CLEAR_BACKGROUND#(r: number, g: number, b: number, a: number)>`  
+Clears background, pretty self explanatory  
+
+## Input
+This is how to get user input :)
+
+#### GET_MOUSE
+`<GET_MOUSE#()>`
+returns an object that has an x and a y field
+```
+object m_coords is <GET_MOUSE#()>
+writeLn(<m_coords.x>)
+```
+#### IS_KEY_DOWN
+`<IS_KEY_DOWN#(keycode: string)>`  
+Detects if a key is down, eg  
+`<IS_KEY_DOWN#("SPACE")>`  
+The name of the key is in all caps  
+
+#### RIGHT/LEFT MOUSE
+`<RIGHT_MOUSE#()>` returns a bool if right mouse button is down
+`<LEFT_MOUSE#()>` returns a bool if left mouse button is down
+
+#### DELTA
+`<DELTA#()>` returns a number of the amount of ms elapsed since last frame
