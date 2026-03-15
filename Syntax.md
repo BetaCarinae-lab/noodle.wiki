@@ -106,12 +106,23 @@ try {
 ```
 We don't have `finally` because i think `finally` is stupid.
 
-### If/Else
+### If/IfElse/Else
 ```
 if(<condition>) {
   #(condition is true)
 } else {
   #(back up)
+}
+#(OR)
+if(<condition>) {
+  #(condition is true)
+} else if(<condition> {
+  #(condition isn't true
+  but isn't false
+  )
+
+} else {
+  #(backup)
 }
 ```
 
@@ -120,20 +131,18 @@ True is `true`, `yes` or `yeah`
 (do not use the last one in anything important)  
 False is `false`, `no`, or `nah`  
 (same as true here, don't use `nah` in important things)  
-#### Bool Things
-| Thing    | Description |
+#### Boolean Operators
+| Operator    | Description |
 | ----------- | ----------- |
 | `<bool> && <bool>`   | Boolean And |
-| `<bool> || <bool>` | Boolean Or |
+| `<bool> \|\| <bool>` | Boolean Or |
 | `<bool> :: <bool>` | Boolean Xor |
 | `!<bool>` | Boolean Not |
-
-(The 2nd to last one is OR, its `||`, Markdown was being weird, TODO: Fix)
 
 ### Array
 Arrays are declared like:  
 `array [name] is [values]`  
 so `array arr is [10, 20, 30`  
 you can access them like:  
-`<[name] at [point]`  
-`<arr at 10>`  
+`<[name][index]>`  
+`<arr[10]>`  
